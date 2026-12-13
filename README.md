@@ -13,6 +13,7 @@ First-release learning implementation, with explicit scope below. This is one in
 - UTF-8 SRT import
 - Positive/negative millisecond offsets
 - Zero-clamped timestamps
+- Optional omission of cues that end at or before zero
 - Preserved multiline cue text
 
 ## Requirements
@@ -31,7 +32,7 @@ Commands run from the repository root. Lines marked for a particular operating s
 
 ## Example workflow
 
-Open a small SRT, enter 500 to delay all cues, then -2000 to move them earlier. Export to a fresh file and compare cue text.
+Open a small SRT, enter 500 to delay all cues, then -2000 to move them earlier. Choose Omit cues that end at or before zero to remove fully elapsed cues from the preview and export. Partially visible cues still start at zero. Export to a fresh file and compare cue text.
 
 ## Architecture, configuration, and data
 
